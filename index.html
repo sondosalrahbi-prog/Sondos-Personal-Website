@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="reset.css">
     <link rel="stylesheet" href="theem.css">
     <link rel="stylesheet" href="style.css">
-
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
@@ -19,27 +19,38 @@
                 <img class="img" src="imgs/profile.jfif" alt="my photo">
             </div>
             <div>
-                <p class="name">Sondos Developer</p>
-                <p class="job">Fronend Developer Sutdent</p>
+                <h1 class="name">Sondos Developer</h1>
+                <p class="job">Frontend Developer Student</p>
                 <p class="description">
                     Passionate about building modern, responsive, and user-friendly web applications using Angular,
                     React, and TypeScript.
                 </p>
-                <button class="view">View Projects </button>
-                <button class="Download">Download CV </button>
+                <div class="buttons">
 
+                    <button class="btn view">
+                        View Projects
+                        <span aria-hidden="true">→</span>
+                    </button>
+
+                    <button class="btn download">
+                        Download CV
+                        <span aria-hidden="true">↓</span>
+                    </button>
+
+                </div>
                 <div class="icon">
-                    <a href="https://github.com/"><img src="imgs/github.png"></a>
-                    <a href="https://www.linkedin.com/"><img src="imgs/in.png"></a>
-                    <a href="https://mail.google.com/"><img src="imgs/gmail.png"></a>
+                    <a href="https://github.com/"><img src="imgs/github.png" alt="GitHub"></a>
+                    <a href="https://www.linkedin.com/"><img src="imgs/in.png" alt="LinkedIn"></a>
+                    <a href="https://mail.google.com/"><img src="imgs/gmail.png" alt="Email"></a>
                 </div>
             </div>
         </div>
 
         <section class="sec-1">
-            <p class="dev">Development Snapshot</p>
-            <p class="q-riew">A quick look at my learning and activity</p>
-
+            <div>
+                <p class="dev">Development Snapshot</p>
+                <p class="q-riew">A quick look at my learning and activity</p>
+            </div>
             <div class="act-cards">
 
                 <div class="card">
@@ -51,7 +62,7 @@
                 </div>
                 <div class="card">
                     <p class="num">800+</p>
-                    <p>Hours Learning</p>
+                    <p class="des">Hours Learning</p>
                     <small>
                         and still counting
                     </small>
@@ -63,7 +74,6 @@
                         this year
                     </small>
                 </div>
-
                 <div class="card">
                     <p class="num">25+</p>
                     <p>UI Components</p>

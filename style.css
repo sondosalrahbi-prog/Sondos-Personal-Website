@@ -1,48 +1,69 @@
 body {
 
     background-color: var(--primary-color);
+    font-family: 'Inter', sans-serif;
+}
+
+.buttons {
+    display: flex;
+    align-items: center;
+    gap: 16px;
 }
 
 main {
     background-color: var(--color4);
-    border-radius: 10px;
-    margin: 20px 20px 0 20px;
+    border-radius: 20px;
+    margin: 40px auto;
+    box-sizing: border-box;
+    width: 90%;
+    max-width: 1200px;
+    padding: 60px 80px;
+
+
 }
+
 
 .header {
     display: flex;
-    gap: 1rem;
-    justify-content: center;
-    border: 0px solid;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 80px;
 
 }
 
 .header .name {
-    font-family: Inter;
+    font-family: 'Inter', sans-serif;
     font-weight: 500;
-    font-style: Medium;
     font-size: 60px;
     line-height: 60px;
     letter-spacing: 0.26px;
+    color: #0F172B;
+    margin: 0;
+    background: linear-gradient(90deg,
+            #193CB8 0%,
+            #432DD7 50%,
+            #8200DB 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
 }
 
 .header .job {
     color: #45556C;
-    font-family: Inter;
     font-weight: 400;
-    font-style: Regular;
+    margin: 8px 0 16px;
     font-size: 24px;
     line-height: 32px;
     letter-spacing: 0.07px;
 }
 
 .header .description {
-    font-family: Inter;
     font-weight: 400;
-    font-style: Regular;
+    margin: 0 0 20px;
     font-size: 18px;
-    line-height: 29.25px;
+    line-height: 1.6;
     letter-spacing: -0.44px;
+    max-width: 550px;
     color: #62748E;
 }
 
@@ -52,41 +73,96 @@ main {
 }
 
 .header .img {
-    border: 3px solid rgba(79, 1, 109, 0.834);
-    border-radius: 100%;
+    display: block;
+    border: 3px solid transparent;
+    border-radius: 50%;
     width: 200px;
     height: 200px;
+    object-fit: cover;
+
+    background:
+        linear-gradient(white, white) padding-box,
+        linear-gradient(135deg,
+            #06376e 0%,
+            #761ac6 50%,
+            #FB64B6 100%) border-box;
 }
 
-.header .view {
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 15px 24px;
+    border: none;
+    border-radius: 10px;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+
+    cursor: pointer;
+    transition: background 0.3s ease,
+        transform 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.view {
     color: white;
-    margin: 10px 0;
-    border-radius: 10px;
-    padding: 15px 20px;
-    border: 0px;
-    background: linear-gradient(90deg, #155DFC 0%, #501251 100%);
+    background: linear-gradient(90deg,
+            #155DFC 0%,
+            #501251 100%);
 }
 
-.header .Download {
-    margin: 10px;
-    border: 0px;
-    border-radius: 10px;
-    padding: 15px 20px;
-    background: #F1F5F9;
+.download:hover {
+    background-color: #E2E8F0;
+}
+
+.Download {
+    color: #314158;
+    background-color: #F1F5F9;
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.icon {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.icon a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    background-color: #F1F5F9;
+    border-radius: 50%;
+    transition: background-color 0.3s ease;
 }
 
 .icon img {
-    background-color: #F1F5F9;
-    border-radius: 100%;
     width: 20px;
-    height:20px;
-    padding: 10px;
+    height: 20px;
+    object-fit: contain;
+    display: block;
+}
+
+.icon a:hover {
+    background-color: #E2E8F0;
 }
 
 .dev {
-    font-family: Inter;
     font-weight: 500;
-    font-style: Medium;
     font-size: 36px;
     line-height: 40px;
     letter-spacing: 0.37px;
@@ -102,15 +178,12 @@ main {
 }
 
 .sec-1 {
-    margin: 0 20px;
-    padding: 10px;
-    border: 0px solid;
     background-color: var(--color4);
 }
 
 .act-cards {
-    display: flex;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
     gap: 1rem;
 }
 
@@ -121,10 +194,29 @@ main {
 }
 
 .card .num {
-    font-family: Inter;
+
     font-weight: 600;
     font-style: Semi Bold;
     font-size: 30px;
     line-height: 36px;
     letter-spacing: -0.35px;
+}
+
+.card small {
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0px;
+    color: #90A1B9;
+
+
+}
+
+.card .des {
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: 0px;
+    color: #314158;
 }
