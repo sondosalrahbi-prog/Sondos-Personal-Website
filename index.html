@@ -13,7 +13,6 @@
 <body>
 
     <main>
-
         <div class="header">
             <div>
                 <img class="img" src="imgs/profile.jfif" alt="my photo">
@@ -47,43 +46,262 @@
         </div>
 
         <section class="sec-1">
-            <div>
-                <p class="dev">Development Snapshot</p>
-                <p class="q-riew">A quick look at my learning and activity</p>
+            <div class="snapshot-header">
+                <div>
+                    <h2 class="dev">Development Snapshot</h2>
+
+                    <p class="q-riew">
+                        A quick look at my learning and activity
+                    </p>
+                </div>
+                <div class="status">
+                    <span class="status-dot"></span>
+                    <span>actively building</span>
+                </div>
+
+
             </div>
             <div class="act-cards">
 
                 <div class="card">
                     <p class="num">50k+</p>
-                    <p>Lines of Code</p>
-                    <small>
-                        across all projects
-                    </small>
+                    <p class="des">Lines of Code</p>
+                    <small>across all projects</small>
                 </div>
+
                 <div class="card">
                     <p class="num">800+</p>
                     <p class="des">Hours Learning</p>
-                    <small>
-                        and still counting
-                    </small>
+                    <small>and still counting</small>
                 </div>
+
                 <div class="card">
                     <p class="num">120+</p>
-                    <p>Git Commits</p>
-                    <small>
-                        this year
-                    </small>
+                    <p class="des">Git Commits</p>
+                    <small>this year</small>
                 </div>
+
                 <div class="card">
                     <p class="num">25+</p>
-                    <p>UI Components</p>
-                    <small>
-                        built from scratch
-                    </small>
+                    <p class="des">UI Components</p>
+                    <small>built from scratch</small>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="section-2">
+
+            <div class="Recent-journey">
+                <p class="RJ"> Recent Journey</p>
+                <div class="Journey">
+
+
+                    <div class="journey-item">
+                        <span class="journey-icon" aria-hidden="true">✓</span>
+                        <div class="journey-content">
+                            <p class="text-RJ">Built a fully responsive portfolio website</p>
+                            <small>May 2025</small>
+                        </div>
+                    </div>
+
+
+
+                    <div class="journey-item">
+                        <span class="journey-icon" aria-hidden="true">✓</span>
+                        <div class="journey-content">
+                            <p class="text-RJ">Learned Angular component architecture & signals</p>
+                            <small>Apr 2025</small>
+                        </div>
+                    </div>
+
+
+                    <div class="journey-item">
+                        <span class="journey-icon" aria-hidden="true">✓</span>
+                        <div class="journey-content">
+
+                            <p class="text-RJ">Started using Git & GitHub for version control</p>
+                            <small>Mar 2025</small>
+                        </div>
+                    </div>
+
+                    <div class="journey-item">
+                        <span class="journey-icon" aria-hidden="true">✓</span>
+                        <div class="journey-content">
+                            <p class="text-RJ">Created reusable UI component library</p>
+                            <small>Feb 2025</small>
+                        </div>
+                    </div>
+
+                    <div class="journey-item">
+                        <span class="journey-icon" aria-hidden="true">✓</span>
+                        <div class="journey-content">
+                            <p class="text-RJ">Exploring AI-assisted development workflows</p>
+                            <small>Ongoing</small>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+
+
+
+            <!-- <img class="portfolio-img" src="imgs/image.png"> -->
+            <div class="portfolio">
+                <div class="port-top">
+                    <div class="terminal-dots">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <p class="port-p">~/portfolio — zsh</p>
+                </div>
+
+
+                <div class="terminal-block">
+                    <p class="terminal-command">
+                        <span class="prompt">❯</span>
+                        whoami
+                    </p>
+
+                    <p class="terminal-output text-green">
+                        frontend-dev-student
+                    </p>
+                </div>
+
+                <div class="terminal-block">
+                    <p class="terminal-command">
+                        <span class="prompt">❯</span>
+                        currently-learning
+                    </p>
+
+                    <p class="terminal-output text-blue">
+                        angular react typescript
+                    </p>
+                </div>
+
+                <div class="terminal-block">
+                    <p class="terminal-command">
+                        <span class="prompt">❯</span>
+                        workflow
+                    </p>
+
+                    <p class="terminal-output text-muted">
+                        ai-assisted development
+                    </p>
+                </div>
+
+                <div class="terminal-block">
+                    <p class="terminal-command">
+                        <span class="prompt">❯</span>
+                        status
+                    </p>
+
+                    <p class="terminal-output text-green">
+                        ● actively building
+                    </p>
+                </div>
+                <div class="terminal-cursor" aria-hidden="true">
+                    <span class="prompt">❯</span>
+                    <span class="cursor"></span>
                 </div>
             </div>
         </section>
+
+
+        <div class="achievements">
+            <div class="achiev">
+                <span>♧</span>
+                <span>15+ Projects Built</span>
+            </div>
+            <div class="achiev">
+                <span>◷</span>
+                <span>6+ Months with Angular & React</span>
+            </div>
+            <div class="achiev">
+                <span>✧</span>
+                <span>Daily AI-Assisted Dev</span>
+            </div>
+            <div class="achiev">
+                <span>❯</span>
+                <span>Open to Opportunities</span>
+            </div>
+        </div>
+
+
+        <section class="projects">
+
+            <h2>Projects</h2>
+
+            <p class="subtitle">
+                A collection of my recent work and learning projects
+            </p>
+
+            <div id="projects" class="grid"></div>
+
+        </section>
+
+
+
+
+
+
     </main>
+
+
+    <template id="project-card">
+
+        <div class="card">
+
+            <div class="banner">
+                <span class="icon"></span>
+            </div>
+
+            <div class="content">
+
+                <h3></h3>
+
+                <p class="description"></p>
+
+                <div class="tags"></div>
+
+                <p class="highlight"></p>
+
+                <div class="links">
+
+    <a class="code">
+        <img src="imgs/github.png" alt="">
+        <span>Code</span>
+    </a>
+
+    <a class="demo">
+        <svg viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.5"
+             stroke-linecap="round"
+             stroke-linejoin="round"
+             aria-hidden="true">
+
+            <path d="M13 5h6v6"/>
+            <path d="M19 5l-9 9"/>
+            <path d="M19 13v6H5V5h6"/>
+
+        </svg>
+
+        <span>Live Demo</span>
+    </a>
+
+</div>
+
+            </div>
+
+        </div>
+
+    </template>
+    <script src="projects.js"></script>
+
 </body>
 
 </html>
