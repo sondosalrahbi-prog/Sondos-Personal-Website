@@ -242,66 +242,92 @@
 
         </section>
 
+        <template id="project-card">
 
+            <div class="card">
 
+                <div class="banner">
+                    <span class="icon"></span>
+                </div>
 
+                <div class="content">
 
+                    <h3></h3>
 
+                    <p class="description"></p>
+
+                    <div class="tags"></div>
+
+                    <p class="highlight"></p>
+
+                    <div class="links">
+
+                        <a class="code">
+                            <img src="imgs/github.png" alt="">
+                            <span>Code</span>
+                        </a>
+
+                        <a class="demo">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+
+                                <path d="M13 5h6v6" />
+                                <path d="M19 5l-9 9" />
+                                <path d="M19 13v6H5V5h6" />
+
+                            </svg>
+
+                            <span>Live Demo</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </template>
+        <template id="experience-template">
+
+            <article class="experience-item">
+
+                <span class="experience-dot" aria-hidden="true"></span>
+
+                <div class="experience-content">
+
+                    <div class="experience-header">
+
+                        <div class="experience-info">
+
+                            <h3 class="experience-title"></h3>
+
+                            <p class="experience-company"></p>
+
+                        </div>
+
+                        <span class="experience-date"></span>
+
+                    </div>
+
+                    <ul class="experience-details"></ul>
+
+                </div>
+
+            </article>
+
+        </template>
+        <script src="projects.js"></script>
+        <script src="experience.js"></script>
+
+        <section class="experience">
+
+            <h2>Experience</h2>
+
+            <div id="experience-list" class="experience-list">
+            </div>
+
+        </section>
     </main>
-
-
-    <template id="project-card">
-
-        <div class="card">
-
-            <div class="banner">
-                <span class="icon"></span>
-            </div>
-
-            <div class="content">
-
-                <h3></h3>
-
-                <p class="description"></p>
-
-                <div class="tags"></div>
-
-                <p class="highlight"></p>
-
-                <div class="links">
-
-    <a class="code">
-        <img src="imgs/github.png" alt="">
-        <span>Code</span>
-    </a>
-
-    <a class="demo">
-        <svg viewBox="0 0 24 24"
-             fill="none"
-             stroke="currentColor"
-             stroke-width="1.5"
-             stroke-linecap="round"
-             stroke-linejoin="round"
-             aria-hidden="true">
-
-            <path d="M13 5h6v6"/>
-            <path d="M19 5l-9 9"/>
-            <path d="M19 13v6H5V5h6"/>
-
-        </svg>
-
-        <span>Live Demo</span>
-    </a>
-
-</div>
-
-            </div>
-
-        </div>
-
-    </template>
-    <script src="projects.js"></script>
-
 </body>
 
 </html>

@@ -696,3 +696,141 @@ main {
 .projects .links a:hover {
     color: #155DFC;
 }
+
+
+.experience {
+    margin-top: 80px;
+}
+
+.experience h2 {
+    font-size: 36px;
+    font-weight: 500;
+    line-height: 40px;
+    color: #0F172B;
+    margin: 0 0 32px;
+}
+
+.experience-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.experience-item {
+    position: relative;
+
+    border-left: 2px solid #2B7FFF;
+
+    padding-left: 24px;
+}
+.experience-dot {
+    position: absolute;
+
+    top: 0;
+    left: -7px;
+
+    width: 12px;
+    height: 12px;
+
+    box-sizing: border-box;
+    border: 2px solid white;
+    border-radius: 50%;
+
+    background-color: #2B7FFF;
+}.experience-content {
+    background: linear-gradient(
+        90deg,
+        #F5F9FC 0%,
+        #FFFFFF 100%
+    );
+
+    border-radius: 12px;
+    padding: 24px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}.experience-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.experience-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.experience-title {
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 28px;
+    color: #0F172B;
+    margin: 0;
+}
+
+.experience-company {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    color: #2B7FFF;
+    margin: 0;
+}
+
+.experience-date {
+    font-size: 12px;
+    line-height: 20px;
+    color: #62748E;
+
+    white-space: nowrap;
+    flex-shrink: 0;
+}.experience-details {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    margin: 0;
+    padding-left: 16px;
+
+    list-style-type: disc;
+}
+
+.experience-details li {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #45556C;
+}
+
+.experience-details li::marker {
+    color: #2B7FFF;
+.experience-item {
+    --experience-color: #2B7FFF;
+
+    position: relative;
+    border-left: 2px solid var(--experience-color);
+    padding-left: 24px;
+}
+
+.experience-dot {
+    background-color: var(--experience-color);
+}
+
+.experience-company {
+    color: var(--experience-color);
+}
+
+.experience-details li::marker {
+    color: var(--experience-color);
+}
+}.experience-item.opportunity {
+    --experience-color: #AD46FF;
+}
+
+.experience-item.opportunity .experience-content {
+    background: linear-gradient(
+        90deg,
+        #FAF5FF,
+        #FFFFFF
+    );
+}
