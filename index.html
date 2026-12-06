@@ -3,7 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>CV</title>
+ <title>Sondos Al-Rahbi | Frontend Developer </title>
     <link rel="stylesheet" href="reset.css">
     <link rel="stylesheet" href="theem.css">
     <link rel="stylesheet" href="style.css">
@@ -13,7 +13,7 @@
 <body>
 
     <main>
-        <div class="header">
+        <header class="header">
             <div>
                 <img class="img" src="imgs/profile.jfif" alt="my photo">
             </div>
@@ -21,20 +21,31 @@
                 <h1 class="name">Sondos Developer</h1>
                 <p class="job">Frontend Developer Student</p>
                 <p class="description">
-                    Passionate about building modern, responsive, and user-friendly web applications using Angular,
-                    React, and TypeScript.
+                    Software Engineering graduate with hands-on
+                    experience in software development, full-stack
+                    web technologies, IT infrastructure, and automation.
+                    Passionate about building innovative solutions
+                    and sharing technical knowledge.
                 </p>
                 <div class="buttons">
 
-                    <button class="btn view">
+
+                    <a class="btn view" href="#projects-section">
+
                         View Projects
                         <span aria-hidden="true">→</span>
-                    </button>
 
-                    <button class="btn download">
+                    </a>
+
+
+
+                    <a class="btn download" href="assets/Sondos_Al-Rahbi.pdf" download="Sondos-CV.pdf">
+
                         Download CV
                         <span aria-hidden="true">↓</span>
-                    </button>
+
+                    </a>
+
 
                 </div>
                 <div class="icon">
@@ -43,7 +54,7 @@
                     <a href="https://mail.google.com/"><img src="imgs/gmail.png" alt="Email"></a>
                 </div>
             </div>
-        </div>
+        </header>
 
         <section class="sec-1">
             <div class="snapshot-header">
@@ -230,7 +241,8 @@
         </div>
 
 
-        <section class="projects">
+
+        <section class="projects" id="projects-section">
 
             <h2>Projects</h2>
 
@@ -241,6 +253,7 @@
             <div id="projects" class="grid"></div>
 
         </section>
+
 
         <template id="project-card">
 

@@ -23,7 +23,11 @@
 
 
 :root {
+--hero-gradient-start: #193CB8;
+--hero-gradient-middle: #432DD7;
+--hero-gradient-end: #8200DB;
 
+--hero-job-color: #45556C;
    font-family: Inter, sans-serif;
 
    --primary-color: #F8FAFC;

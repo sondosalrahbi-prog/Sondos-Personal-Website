@@ -1,3 +1,9 @@
+html {
+    scroll-behavior: smooth;
+}
+
+
+
 body {
 
     background-color: var(--primary-color);
@@ -39,10 +45,13 @@ main {
     letter-spacing: 0.26px;
     color: #0F172B;
     margin: 0;
-    background: linear-gradient(90deg,
-            #193CB8 0%,
-            #432DD7 50%,
-            #8200DB 100%);
+    background: linear-gradient(
+        90deg,
+        var(--hero-gradient-start),
+        var(--hero-gradient-middle),
+        var(--hero-gradient-end)
+    );
+
     background-clip: text;
     -webkit-background-clip: text;
     color: transparent;
@@ -94,7 +103,7 @@ main {
     align-items: center;
     justify-content: center;
     gap: 10px;
-
+text-decoration: none;
     padding: 15px 24px;
     border: none;
     border-radius: 10px;
@@ -507,6 +516,9 @@ main {
     .cursor {
         animation: none;
     }
+        html {
+        scroll-behavior: auto;
+    }
 }
 
 .achievements {
@@ -544,6 +556,7 @@ main {
 
 .projects {
     margin-top: 80px;
+    scroll-margin-top: 50px;
 }
 
 .projects h2 {
