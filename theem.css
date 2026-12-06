@@ -26,83 +26,53 @@
 
    font-family: Inter, sans-serif;
 
-   /* =========================
-       General Colors
-    ========================= */
-
    --primary-color: #F8FAFC;
    --secndry-color: #EFF6FF4D;
    --therd-color: #FAF5FF33;
    --color4: #FFFFFF;
    --gray: #534f56c4;
 
-   /* =========================
-       Text Colors
-    ========================= */
 
    --text-primary: #0F172B;
    --text-secondary: #314158;
    --text-muted: #62748E;
 
-   /* =========================
-       Neutral Colors
-    ========================= */
+
 
    --white: #FFFFFF;
    --surface-light: #F5F7F9;
    --border-light: #E2E8F0;
 
-   /* =========================
-       Blue Palette
-    ========================= */
 
    --blue-bg: #EFF6FF;
    --blue-border: #BFDBFE;
    --blue-text: #155DFC;
 
-   /* =========================
-       Purple Palette
-    ========================= */
 
    --purple-bg: #FAF5FF;
    --purple-border: #E9D5FF;
    --purple-text: #9810FA;
 
-   /* =========================
-       Pink Palette
-    ========================= */
 
    --pink-bg: #FDF2F8;
    --pink-border: #FBCFE8;
    --pink-text: #E60076;
 
-   /* =========================
-       Cyan Palette
-    ========================= */
 
    --cyan-bg: #ECFEFF;
    --cyan-border: #A5F3FC;
    --cyan-text: #007595;
 
-   /* =========================
-       Green Palette
-    ========================= */
-
    --green-bg: #F0FDF4;
    --green-border: #BBF7D0;
    --green-text: #15803D;
 
-   /* =========================
-       Orange Palette
-    ========================= */
 
    --orange-bg: #FFFBEB;
    --orange-border: #FDE68A;
    --orange-text: #B45309;
 
-   /* =========================
-       Experience Colors
-    ========================= */
+
 
    --experience-work-color: #2B7FFF;
    --experience-work-bg: #F5F9FC;
