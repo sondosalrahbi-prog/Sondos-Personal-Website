@@ -64,20 +64,15 @@ card.querySelector(".demo").href = project.demoUrl;
     // Technology Tags
     const tagDiv = card.querySelector(".tags");
 
-    project.tags.forEach((tag) => {
+ project.tags.forEach((tag) => {
+    const spanTag = document.createElement("span");
+    spanTag.classList.add("tag");
+    spanTag.textContent = tag;
+    tagDiv.append(spanTag);
+});
 
-        const spanTag = document.createElement("span");
+card.querySelector(".highlight").textContent = project.highlight;
 
-        spanTag.classList.add("tag");
-
-        spanTag.textContent = tag;
-
-        tagDiv.append(spanTag);
-    card.querySelector(".highlight").textContent = project.highlight;
-
-    });
-
-    // Render card
-    grid.append(card);
+grid.append(card);
 
 });
