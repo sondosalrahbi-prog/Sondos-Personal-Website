@@ -45,12 +45,10 @@ main {
     letter-spacing: 0.26px;
     color: #0F172B;
     margin: 0;
-    background: linear-gradient(
-        90deg,
-        var(--hero-gradient-start),
-        var(--hero-gradient-middle),
-        var(--hero-gradient-end)
-    );
+    background: linear-gradient(90deg,
+            var(--hero-gradient-start),
+            var(--hero-gradient-middle),
+            var(--hero-gradient-end));
 
     background-clip: text;
     -webkit-background-clip: text;
@@ -103,7 +101,7 @@ main {
     align-items: center;
     justify-content: center;
     gap: 10px;
-text-decoration: none;
+    text-decoration: none;
     padding: 15px 24px;
     border: none;
     border-radius: 10px;
@@ -516,7 +514,8 @@ text-decoration: none;
     .cursor {
         animation: none;
     }
-        html {
+
+    html {
         scroll-behavior: auto;
     }
 }
@@ -1108,11 +1107,13 @@ text-decoration: none;
 
     text-align: center;
 }
+
 .contact-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 16px;
 }
+
 .contact-card {
     display: flex;
     flex-direction: column;
@@ -1137,7 +1138,9 @@ text-decoration: none;
     font-size: 12px;
     line-height: 18px;
     color: var(--text-muted);
-}.contact-icon {
+}
+
+.contact-icon {
     width: 44px;
     height: 44px;
 
@@ -1165,4 +1168,384 @@ text-decoration: none;
     font-size: 12px;
     line-height: 16px;
     color: var(--text-muted);
+}
+
+
+@media screen and (max-width: 780px) {
+    main {
+        width: 94%;
+        margin: 20px auto;
+        padding: 24px 20px;
+        border-radius: 16px;
+    }
+
+    .header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .header .img {
+        width: 130px;
+        height: 130px;
+        border-width: 4px;
+    }
+
+    .header .name {
+        font-size: 32px;
+        line-height: 40px;
+        text-align: center;
+    }
+
+    .header .job {
+        font-size: 18px;
+        line-height: 26px;
+        margin: 8px 0 16px;
+        text-align: center;
+
+    }
+
+    .header .description {
+        font-size: 14px;
+        line-height: 1.7;
+        margin-bottom: 20px;
+        text-align: justify;
+
+    }
+
+    .buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .btn {
+        box-sizing: border-box;
+        width: 190px;
+        max-width: 100%;
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+
+    .header .icon {
+        justify-content: center;
+        gap: 12px;
+        margin-top: 20px;
+    }
+
+    .header .icon a {
+        width: 44px;
+        height: 44px;
+    }
+
+    .header .icon img {
+        width: 18px;
+        height: 18px;
+    }
+
+    .sec-1,
+    .projects,
+    .experience,
+    .skills,
+    .education,
+    .contact {
+        margin-top: 48px;
+    }
+
+    .dev,
+    .projects h2,
+    .experience h2,
+    .skills h2,
+    .education h2,
+    .contact-header h2 {
+        font-size: 26px;
+        line-height: 34px;
+    }
+
+    .snapshot-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: 20px;
+    }
+
+    .q-riew {
+        font-size: 12px;
+        line-height: 18px;
+    }
+
+    .status {
+        font-size: 11px;
+        padding: 6px 10px;
+    }
+
+    .act-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .act-cards .card {
+        padding: 14px;
+    }
+
+    .card .num {
+        font-size: 24px;
+        line-height: 30px;
+    }
+
+    .card .des {
+        font-size: 12px;
+        line-height: 18px;
+    }
+
+    .card small {
+        font-size: 11px;
+        line-height: 16px;
+    }
+
+    .section-2 {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+        margin: 24px 0;
+    }
+
+    .Recent-journey {
+        padding: 16px;
+    }
+
+    .Journey {
+        gap: 16px;
+    }
+
+    .text-RJ {
+        font-size: 13px;
+    }
+
+    .portfolio {
+        padding: 16px;
+        gap: 18px;
+        min-width: 0;
+    }
+
+    .terminal-command,
+    .terminal-output {
+        font-size: 12px;
+        line-height: 18px;
+    }
+
+    .port-top {
+        gap: 10px;
+    }
+
+    .achievements {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        margin-top: 20px;
+    }
+
+    .achiev {
+        font-size: 11px;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .projects .grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .projects .subtitle {
+        font-size: 14px;
+        line-height: 22px;
+        margin-bottom: 24px;
+    }
+
+    .projects .banner {
+        height: 130px;
+    }
+
+    .projects .banner .icon {
+        width: 60px;
+        height: 60px;
+        font-size: 30px;
+    }
+
+    .projects .content {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .projects .content h3 {
+        font-size: 18px;
+        line-height: 26px;
+    }
+
+    .projects .description {
+        font-size: 13px;
+    }
+
+    .projects .tags {
+        gap: 6px;
+    }
+
+    .projects .tag {
+        font-size: 11px;
+        padding: 4px 10px;
+    }
+
+    .projects .links {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .projects .links a {
+        font-size: 12px;
+    }
+
+    .experience-list {
+        gap: 20px;
+    }
+
+    .experience-item {
+        padding-left: 16px;
+    }
+
+    .experience-content {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .experience-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .experience-meta {
+        align-items: flex-start;
+        gap: 4px;
+    }
+
+    .experience-title {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .experience-role {
+        font-size: 13px;
+    }
+
+    .experience-details li {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .experience-date,
+    .experience-location {
+        white-space: normal;
+    }
+
+    .skills-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    .skill-card {
+        padding: 20px;
+        gap: 12px;
+    }
+
+    .skill-title {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .skill-items {
+        gap: 8px 14px;
+    }
+
+    .skill-items span {
+        font-size: 13px;
+    }
+
+    .skills-note {
+        font-size: 12px;
+        padding: 14px;
+        margin-top: 20px;
+    }
+
+    .education-list {
+        gap: 16px;
+    }
+
+    .education-card {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .education-icon {
+        width: 44px;
+        height: 44px;
+        font-size: 22px;
+    }
+
+    .education-degree {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .education-university {
+        font-size: 13px;
+        line-height: 20px;
+    }
+
+    .education-description {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .contact-header {
+        gap: 10px;
+        margin-bottom: 24px;
+    }
+
+    .contact-subtitle {
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+    .contact-description {
+        font-size: 13px;
+        line-height: 20px;
+    }
+
+    .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    .contact-card {
+        padding: 24px 16px;
+    }
+
+    .footer {
+        margin: 24px 20px;
+        padding-top: 20px;
+    }
+
+    .footer-copyright {
+        font-size: 12px;
+    }
+
+    .footer-description {
+        font-size: 11px;
+    }
+
+    .experience-title,
+    .education-info,
+    .projects .content,
+    .contact-card p,
+    .skill-items span {
+        overflow-wrap: anywhere;
+    }
 }
